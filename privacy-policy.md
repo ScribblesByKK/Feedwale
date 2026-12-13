@@ -7,7 +7,7 @@ title: Feedwale Privacy Policy
 
 _Last updated: December 3, 2026_
 
-Feedwale is a free RSS reader for Windows 11, published by Kwisatz Haderach ("we"). This policy explains what
+Feedwale is a free RSS reader for Windows 11, published by Kumara Krishnan ("we"). This policy explains what
 data Feedwale handles and where it goes.
 
 **In short: the Feedwale app does not collect, sell, or share your personal data. It contains no analytics,
