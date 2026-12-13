@@ -58,6 +58,8 @@ footer a{color:var(--muted);margin-inline-end:16px}
 .copy .i-ok{display:none;color:#7ee787}
 .copy.done .i-copy{display:none}.copy.done .i-ok{display:block}
 @media (max-width:560px){.term code{font-size:.85rem}}
+/* The command is longer than the phone is wide: wrap it after "install" instead of scrolling it out of sight. */
+@media (max-width:430px){.term code{white-space:normal;overflow-wrap:anywhere}}
 
 .slide img{cursor:zoom-in}
 .lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#000000f2;color:#fff;overflow:hidden}
